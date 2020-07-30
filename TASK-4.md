@@ -19,5 +19,5 @@
 ## Fitting the model.
 ![](https://user-images.githubusercontent.com/66696754/88884336-f96eb500-d1fb-11ea-98e2-87fc32ae8567.png)
 ## Generating and printing the text.
-https://user-images.githubusercontent.com/66696754/88884337-f96eb500-d1fb-11ea-8fda-fbaec0c99464.png
+![](https://user-images.githubusercontent.com/66696754/88884337-f96eb500-d1fb-11ea-8fda-fbaec0c99464.png)
 
